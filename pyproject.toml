@@ -72,7 +72,7 @@ covdefaults = "2.3.0"
 coverage = { version = "7.17.5", extras = ["toml"] }
 pre-commit-hooks = "6.0.0"
 prek = "0.5.12"
-pylint = "4.1.4"
+pylint = "4.1.5"
 pytest = "9.2.0"
 pytest-asyncio = "1.5.0"
 pytest-cov = "7.1.0"
