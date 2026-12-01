@@ -71,7 +71,7 @@ codespell = "2.4.3"
 covdefaults = "2.3.0"
 coverage = { version = "7.18.0", extras = ["toml"] }
 pre-commit-hooks = "6.0.0"
-prek = "0.5.12"
+prek = "0.6.0"
 pylint = "4.1.5"
 pytest = "9.2.0"
 pytest-asyncio = "1.5.0"
