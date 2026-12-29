@@ -82,7 +82,7 @@ syrupy = "8.0.2"
 ty = "1.5.0"
 typer = "0.24.1"
 yamllint = "1.38.0"
-zizmor = "1.33.1"
+zizmor = "1.34.0"
 actionlint-py = "1.7.12.25"
 shellcheck-py = "0.12.0.1"
 
