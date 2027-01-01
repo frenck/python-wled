@@ -644,6 +644,7 @@ class WLED:  # pylint: disable=too-many-public-methods
         custom2: int | None = None,
         custom3: int | None = None,
         effect: int | str | None = None,
+        effect_defaults: bool | None = None,
         freeze: bool | None = None,
         individual: Sequence[
             int | Sequence[int] | tuple[int, int, int, int] | tuple[int, int, int]
@@ -679,6 +680,7 @@ class WLED:  # pylint: disable=too-many-public-methods
             custom2: Effect custom slider 2, between 0 and 255.
             custom3: Effect custom slider 3, between 0 and 31.
             effect: The effect number (or name) to use on this segment.
+            effect_defaults: Load the effect defaults when switching effects.
             freeze: Freeze the current segment state.
             individual: A list of colors to use for each LED in the segment.
             intensity: The effect intensity to use on this segment.
@@ -728,6 +730,7 @@ class WLED:  # pylint: disable=too-many-public-methods
             custom2=custom2,
             custom3=custom3,
             effect=effect,
+            effect_defaults=effect_defaults,
             freeze=freeze,
             individual=individual,
             intensity=intensity,
@@ -802,6 +805,7 @@ class WLED:  # pylint: disable=too-many-public-methods
             "c3": update.custom3,
             "frz": update.freeze,
             "fx": update.effect,
+            "fxdef": update.effect_defaults,
             "i": update.individual,
             "ix": update.intensity,
             "len": update.length,
