@@ -488,6 +488,9 @@ class SegmentUpdate:
     effect: int | str | None = None
     """The effect to use, by ID or by name."""
 
+    effect_defaults: bool | None = None
+    """Load the effect defaults when switching effects."""
+
     freeze: bool | None = None
     """Freeze the current state of the segment."""
 

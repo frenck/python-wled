@@ -1662,6 +1662,8 @@ async def prepare_wled_with_device(
     [
         ({"brightness": 200, "on": True}, {"bri": 200, "on": True, "id": 0}),
         ({"effect": "Blink"}, {"fx": 1, "id": 0}),
+        ({"effect": 1, "effect_defaults": True}, {"fx": 1, "fxdef": True, "id": 0}),
+        ({"effect": 1, "effect_defaults": False}, {"fx": 1, "fxdef": False, "id": 0}),
         ({"palette": "Random Cycle"}, {"pal": 1, "id": 0}),
         ({"color_primary": (255, 0, 0)}, {"col": [[255, 0, 0]], "id": 0}),
         (
@@ -1692,6 +1694,8 @@ async def prepare_wled_with_device(
     ids=[
         "basic",
         "effect_by_name",
+        "effect_with_defaults",
+        "effect_without_defaults",
         "palette_by_name",
         "color_primary",
         "color_secondary",
